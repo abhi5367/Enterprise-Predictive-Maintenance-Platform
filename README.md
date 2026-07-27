@@ -269,12 +269,12 @@ Predictive-Maintenance-System/
 
 | Dashboard Overview | Live Inference Engine |
 |:--:|:--:|
-| ![Dashboard](assets/Screenshot 2026-07-27 224605.png) | ![Inference](assets/Screenshot 2026-07-27 224623.png) |
+| ![Dashboard](assets/screenshot-1.png) | ![Inference](assets/screenshot-2.png) |
 | *Live operational snapshot & KPI metrics* | *Status alerts, diagnosis, RUL gauge, SHAP plot* |
 
 | Model Performance | PDF Work Order |
 |:--:|:--:|
-| ![Performance](assets/Screenshot 2026-07-27 224636.png) | ![PDF](assets/Screenshot 2026-07-27 224652.png) |
+| ![Performance](assets/screenshot-3.png) | ![PDF](assets/screenshot-4.png) |
 | *Test-set metrics, anomaly score, working envelope* | *Downloadable maintenance report export* |
 
 ---
