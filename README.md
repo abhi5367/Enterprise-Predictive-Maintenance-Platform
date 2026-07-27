@@ -275,7 +275,7 @@ Predictive-Maintenance-System/
 | Model Performance | PDF Work Order |
 |:--:|:--:|
 | ![Performance](assets/screenshot-3.png) | ![PDF](assets/screenshot-4.png) |
-| *Test-set metrics, anomaly score, working envelope* | *Downloadable maintenance report export* |
+| *Test-set metrics, anomaly score, working envelope* | *Dataset view and related insights* |
 
 ---
 
